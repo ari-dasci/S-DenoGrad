@@ -203,13 +203,13 @@ Under global refinement, `batch_size` only bounds memory: the windows are proces
 
 ## 📄 Citation
 
-The paper describing DenoGrad is under review. Until it is published, please cite the software. GitHub's *Cite this repository* button, built from [`CITATION.cff`](CITATION.cff), gives the reference in APA and BibTeX formats:
+The paper describing DenoGrad has been accepted for publication. Until it appears, please cite the software. GitHub's *Cite this repository* button, built from [`CITATION.cff`](CITATION.cff), gives the reference in APA and BibTeX formats:
 
 ```bibtex
 @software{alonso_ramos_denograd,
   author  = {Alonso-Ramos, J. Javier and Aguilera-Martos, Ignacio and Herrera, Francisco and Herrera-Poyatos, Andr\'{e}s},
   title   = {DenoGrad: A Gradient-Based Framework for Data Refinement in Tabular and Time-Series Learning},
-  version = {2.0.0},
+  version = {2.0.1},
   year    = {2026},
   url     = {https://github.com/ari-dasci/S-DenoGrad}
 }

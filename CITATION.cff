@@ -24,8 +24,8 @@ authors:
     given-names: Andrés
     orcid: "https://orcid.org/0000-0001-9183-5262"
     affiliation: "University of Granada"
-version: "2.0.0"
-date-released: "2026-09-30"
+version: "2.0.1"
+date-released: "2026-12-03"
 license: Apache-2.0
 repository-code: "https://github.com/ari-dasci/S-DenoGrad"
 url: "https://pypi.org/project/denograd/"

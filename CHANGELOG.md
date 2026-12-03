@@ -3,12 +3,16 @@
 All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [2.0.1] — 2026-12-03
+
+No code changes: `denograd.py` is identical to 2.0.0, so results are
+reproducible across the two versions.
 
 ### Changed
 
 - **License changed from AGPL-3.0-or-later to Apache-2.0.** Versions up to and
   including 2.0.0 remain available under AGPL-3.0-or-later.
+- README: the paper has been accepted; the citation section now says so.
 
 ## [2.0.0] — 2026-09-30
 
